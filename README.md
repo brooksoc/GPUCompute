@@ -1,4 +1,4 @@
-# Extract intron feature gff3 from gene_exon gff3 file
+# SpinMealDecider
 
 There are several ways to extract intron feature gff3 from gene_exon gff3 file. We can use GBrowse databases to dump intron based gff3 file as a first option.  
 
@@ -18,7 +18,7 @@ perl [make_intron_feature.pl](http://v22.popgenie.org/script/make_intron_feature
 This is an alternative solution without using GBrowse and MySQL.
 First we need to download and install the latest version of [misopy](https://pypi.python.org/pypi/misopy) and [gffutils](https://github.com/seandavi/GFFutils).  
 <code>
-python [extract_intron_gff3_from_gff3.py](https://raw.github.com/irusri/Extract-intron-from-gff3/master/scripts/extract_intron_gff3_from_gff3.py) [input.gff3] [output.gff3]
+python [extract_intron_gff3_from_gff3.py](https://raw.github.com/irusri/SpinMealDecider/master/scripts/extract_intron_gff3_from_gff3.py) [input.gff3] [output.gff3]
 </code>
 
 Finally we need to filter and sort the output gff3 file  
@@ -49,7 +49,7 @@ Final results similar to [this](http://galaxy.popgenie.org:8080/u/chanaka/h/extr
 ## Extract intron feature sequence file from gene_intron gff3 and fasta file  
 Here we use the output from above steps(processed_intron/output.gff3).
 <code>
-perl [exttract_seq_from_gff3.pl](https://github.com/irusri/Extract-intron-from-gff3/blob/master/scripts/extract_seq_from_gff3.pl) -d genome.fa - gene_intron.gff3 > output_intron.fa
+perl [exttract_seq_from_gff3.pl](https://github.com/irusri/SpinMealDecider/blob/master/scripts/extract_seq_from_gff3.pl) -d genome.fa - gene_intron.gff3 > output_intron.fa
 </code>    
 
 Test results [here](http://galaxy.popgenie.org:8080/u/chanaka/h/extract-intron).  
