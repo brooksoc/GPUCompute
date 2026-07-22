@@ -1,4 +1,4 @@
-# SpinMealDecider
+# supreme
 
 There are several ways to extract intron feature gff3 from gene_exon gff3 file. We can use GBrowse databases to dump intron based gff3 file as a first option.  
 
